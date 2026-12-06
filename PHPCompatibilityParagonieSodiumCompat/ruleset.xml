@@ -243,6 +243,33 @@
         <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_stream_xchacha20_keygenFound"/>
         <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_stream_xchacha20_xorFound"/>
         <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_stream_xchacha20_xor_icFound"/>
+
+        <!-- https://github.com/paragonie/sodium_compat/blob/master/lib/pqcrypto.php -->
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_mlkem768_keypairFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_mlkem768_seed_keypairFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_mlkem768_secretkeyFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_mlkem768_publickeyFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_mlkem768_encFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_mlkem768_decFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_keypairFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_seed_keypairFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_secretkeyFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_publickeyFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_encFound"/>
+        <exclude name="PHPCompatibility.FunctionUse.NewFunctions.sodium_crypto_kem_decFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_mlkem768_publickeybytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_mlkem768_secretkeybytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_mlkem768_seedbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_mlkem768_ciphertextbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_mlkem768_sharedsecretbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_mlkem768_keypairbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_publickeybytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_secretkeybytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_seedbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_ciphertextbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_sharedsecretbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_keypairbytesFound"/>
+        <exclude name="PHPCompatibility.Constants.NewConstants.sodium_crypto_kem_primitiveFound"/>
     </rule>
 
     <!-- Prevent false positives being thrown when run over the code of sodium_compat itself. -->

@@ -239,3 +239,30 @@ sodium_crypto_stream_xchacha20();
 sodium_crypto_stream_xchacha20_keygen();
 sodium_crypto_stream_xchacha20_xor();
 sodium_crypto_stream_xchacha20_xor_ic();
+
+// pqcrypto.php
+sodium_crypto_kem_mlkem768_keypair();
+sodium_crypto_kem_mlkem768_seed_keypair();
+sodium_crypto_kem_mlkem768_secretkey();
+sodium_crypto_kem_mlkem768_publickey();
+sodium_crypto_kem_mlkem768_enc();
+sodium_crypto_kem_mlkem768_dec();
+sodium_crypto_kem_keypair();
+sodium_crypto_kem_seed_keypair();
+sodium_crypto_kem_secretkey();
+sodium_crypto_kem_publickey();
+sodium_crypto_kem_enc();
+sodium_crypto_kem_dec();
+
+echo SODIUM_CRYPTO_KEM_MLKEM768_PUBLICKEYBYTES;
+echo SODIUM_CRYPTO_KEM_MLKEM768_SECRETKEYBYTES;
+echo SODIUM_CRYPTO_KEM_MLKEM768_SEEDBYTES;
+echo SODIUM_CRYPTO_KEM_MLKEM768_CIPHERTEXTBYTES;
+echo SODIUM_CRYPTO_KEM_MLKEM768_SHAREDSECRETBYTES;
+echo SODIUM_CRYPTO_KEM_MLKEM768_KEYPAIRBYTES;
+echo SODIUM_CRYPTO_KEM_PUBLICKEYBYTES;
+echo SODIUM_CRYPTO_KEM_SECRETKEYBYTES;
+echo SODIUM_CRYPTO_KEM_SEEDBYTES;
+echo SODIUM_CRYPTO_KEM_CIPHERTEXTBYTES;
+echo SODIUM_CRYPTO_KEM_SHAREDSECRETBYTES;
+echo SODIUM_CRYPTO_KEM_KEYPAIRBYTES;
