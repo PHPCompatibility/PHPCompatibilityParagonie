@@ -335,5 +335,12 @@
         <exclude-pattern>/sodium_compat/src/Core32/Curve25519/Ge/P3\.php$</exclude-pattern>
         <exclude-pattern>/sodium_compat/src/Core32/Curve25519/Ge/Precomp\.php$</exclude-pattern>
     </rule>
+    <rule ref="PHPCompatibility.FunctionUse.NewFunctionParameters.unpack_offsetFound">
+        <!-- Sodium 1.25.5: These calls to unpack are all done conditionally with a work-around for PHP < 7.1. -->
+        <exclude-pattern>/sodium_compat/src/Core/Base64/Original\.php$</exclude-pattern>
+        <exclude-pattern>/sodium_compat/src/Core/Base64/UrlSafe\.php$</exclude-pattern>
+        <exclude-pattern>/sodium_compat/src/Core/SipHash\.php$</exclude-pattern>
+        <exclude-pattern>/sodium_compat/src/Core/Util\.php$</exclude-pattern>
+    </rule>
 
 </ruleset>
