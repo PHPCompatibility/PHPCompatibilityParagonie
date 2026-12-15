@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This projects adheres to [Semantic Versioning](https://semver.org/) and [Keep a CHANGELOG](https://keepachangelog.com/).
 
+## [2.0.0-alpha5] - 2026-12-15
+
+* Ruleset update for full compatibility with the recently released [`1.25.5`][sodium-compat-1.25.5] version of `sodium_compat`.
+
+[sodium-compat-1.25.5]: https://github.com/paragonie/sodium_compat/releases/tag/v1.25.5
+
 ## [2.0.0-alpha4] - 2026-12-06
 
 * Ruleset update for full compatibility with the recently released versions [`1.25.0`][sodium-compat-1.25.0] and [`2.6.0`][sodium-compat-2.6.0] of `sodium_compat`.
@@ -100,6 +106,7 @@ Initial release of PHPCompatibilityParagonie containing rulesets covering the `r
 
 [Composer PHPCS plugin]: https://github.com/PHPCSStandards/composer-installer/
 
+[2.0.0-alpha5]: https://github.com/PHPCompatibility/PHPCompatibilityParagonie/compare/2.0.0-alpha4...2.0.0-alpha5
 [2.0.0-alpha4]: https://github.com/PHPCompatibility/PHPCompatibilityParagonie/compare/2.0.0-alpha3...2.0.0-alpha4
 [2.0.0-alpha3]: https://github.com/PHPCompatibility/PHPCompatibilityParagonie/compare/2.0.0-alpha2...2.0.0-alpha3
 [2.0.0-alpha2]: https://github.com/PHPCompatibility/PHPCompatibilityParagonie/compare/2.0.0-alpha1...2.0.0-alpha2
